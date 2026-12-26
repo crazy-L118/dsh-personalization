@@ -79,11 +79,7 @@ dsh plugin --profile web rm dsh-personalization
 - 邮箱：crazy_l118@icloud.com
 - GitHub Issues：[提交 issue](https://github.com/crazy-L118/dsh-personalization/issues)
 
-## 赞助
 
-如果这个插件对你有帮助，可以给我的晚餐加一根火腿肠 🌭
-
-![赞赏码](assets/sponsor.jpg)
 
 ## 免责声明
 
